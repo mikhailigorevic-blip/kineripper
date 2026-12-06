@@ -19,7 +19,7 @@ Chromium is installed automatically by Playwright. `ffmpeg` and `mp4decrypt` you
 brew install python@3.11 ffmpeg bento4
 
 # 2. project
-git clone https://github.com/YOUR-USERNAME/kineripper.git
+git clone https://github.com/mikhailigorevic-blip/kineripper.git
 cd kineripper
 python3 -m venv .venv
 source .venv/bin/activate
@@ -59,7 +59,7 @@ sudo unzip -o /tmp/bento4.zip -d /opt
 sudo ln -sf /opt/Bento4-SDK-*/bin/mp4decrypt /usr/local/bin/mp4decrypt
 
 # 3. project
-git clone https://github.com/YOUR-USERNAME/kineripper.git
+git clone https://github.com/mikhailigorevic-blip/kineripper.git
 cd kineripper
 python3 -m venv .venv
 source .venv/bin/activate
@@ -115,7 +115,7 @@ choco install -y python ffmpeg
 ### Project setup
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/kineripper.git
+git clone https://github.com/mikhailigorevic-blip/kineripper.git
 cd kineripper
 python -m venv .venv
 .venv\Scripts\activate
